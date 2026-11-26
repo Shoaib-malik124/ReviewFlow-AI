@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────────────────────
+# AI Review Agent — Python dependencies
+# Install with:  pip install -r requirements.txt
+# Python 3.9–3.13 supported
+# ──────────────────────────────────────────────────────────────
+
+# numpy MUST come first so pip resolves it before langchain pulls
+# in an old 1.x version that has no Python 3.13 wheel
+numpy>=2.0.0
+
+# LangChain ecosystem (≥0.3.20 dropped the numpy<2 constraint)
+langchain>=0.3.20
+langchain-core>=0.3.28
+langchain-huggingface>=0.1.2
+
+# LangGraph — agentic graph framework
+langgraph>=0.2.39
+
+# HuggingFace client
+huggingface-hub>=0.26.2
+
+# Environment variable management
+python-dotenv==1.0.1
